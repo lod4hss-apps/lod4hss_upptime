@@ -40,12 +40,12 @@
     "url": "https://geovistory.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/geovistory.lod4hss.org.ico",
     "slug": "geovistory",
-    "status": "up",
-    "uptime": "99.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.59%",
-    "uptimeYear": "99.77%",
+    "status": "down",
+    "uptime": "99.74%",
+    "uptimeDay": "97.95%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.52%",
+    "uptimeYear": "99.74%",
     "time": 842,
     "timeDay": 623,
     "timeWeek": 794,
@@ -54,7 +54,8 @@
     "dailyMinutesDown": {
       "2026-12-19": 48,
       "2026-12-21": 99,
-      "2026-12-20": 33
+      "2026-12-20": 33,
+      "2026-12-31": 30
     }
   },
   {
@@ -62,12 +63,12 @@
     "url": "https://fuseki.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/fuseki.lod4hss.org.ico",
     "slug": "fuseki",
-    "status": "up",
-    "uptime": "99.78%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.61%",
-    "uptimeYear": "99.78%",
+    "status": "down",
+    "uptime": "99.76%",
+    "uptimeDay": "98.29%",
+    "uptimeWeek": "99.76%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "99.76%",
     "time": 587,
     "timeDay": 513,
     "timeWeek": 616,
@@ -76,7 +77,8 @@
     "dailyMinutesDown": {
       "2026-12-19": 43,
       "2026-12-21": 99,
-      "2026-12-20": 28
+      "2026-12-20": 28,
+      "2026-12-31": 25
     }
   },
   {
@@ -84,12 +86,12 @@
     "url": "https://outline.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/outline.lod4hss.org.ico",
     "slug": "outline",
-    "status": "up",
-    "uptime": "99.79%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.63%",
-    "uptimeYear": "99.79%",
+    "status": "down",
+    "uptime": "99.77%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.58%",
+    "uptimeYear": "99.77%",
     "time": 669,
     "timeDay": 611,
     "timeWeek": 765,
@@ -98,7 +100,8 @@
     "dailyMinutesDown": {
       "2026-12-19": 41,
       "2026-12-21": 99,
-      "2026-12-20": 23
+      "2026-12-20": 23,
+      "2026-12-31": 20
     }
   },
   {
@@ -106,12 +109,12 @@
     "url": "https://graphdb.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/graphdb.lod4hss.org.ico",
     "slug": "graph-db",
-    "status": "up",
-    "uptime": "99.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.73%",
-    "uptimeYear": "99.85%",
+    "status": "down",
+    "uptime": "99.83%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.70%",
+    "uptimeYear": "99.83%",
     "time": 577,
     "timeDay": 389,
     "timeWeek": 634,
@@ -119,7 +122,8 @@
     "timeYear": 577,
     "dailyMinutesDown": {
       "2026-12-21": 99,
-      "2026-12-20": 18
+      "2026-12-20": 18,
+      "2026-12-31": 15
     }
   },
   {
@@ -127,12 +131,12 @@
     "url": "https://sparql-gdb.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/sparql-gdb.lod4hss.org.ico",
     "slug": "sparql-graph-db",
-    "status": "up",
-    "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.74%",
-    "uptimeYear": "99.86%",
+    "status": "down",
+    "uptime": "99.85%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "99.85%",
     "time": 943,
     "timeDay": 1093,
     "timeWeek": 633,
@@ -140,7 +144,8 @@
     "timeYear": 943,
     "dailyMinutesDown": {
       "2026-12-21": 99,
-      "2026-12-20": 13
+      "2026-12-20": 13,
+      "2026-12-31": 10
     }
   },
   {
@@ -148,11 +153,11 @@
     "url": "https://open-gdb.lod4hss.org",
     "icon": "https://icons.duckduckgo.com/ip3/open-gdb.lod4hss.org.ico",
     "slug": "open-graph-db",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.75%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.74%",
     "uptimeYear": "99.86%",
     "time": 1318,
     "timeDay": 981,
@@ -161,7 +166,8 @@
     "timeYear": 1318,
     "dailyMinutesDown": {
       "2026-12-21": 99,
-      "2026-12-20": 9
+      "2026-12-20": 9,
+      "2026-12-31": 5
     }
   },
   {
@@ -181,7 +187,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 251,
+      "2026-12-31": 1043,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
